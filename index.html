@@ -1,114 +1,114 @@
-<!DOCTYPE html>
+<!DOCTYPE html><!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>MuscleCare — Injury Prevention Guide</title>
+<title>Master Muscle Academy — Injury Prevention</title>
 <style>
-  :root{
-    --green:#32cd32;
-    --green-dark:#28a428;
-    --bg:#ffffff;
-    --panel:#f6fff6;
-    --muted:#2b2b2b;
-    --glass: rgba(255,255,255,0.7);
-  }
-  *{box-sizing:border-box}
-  html,body{height:100%}
-  body{
-    margin:0;
-    font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
-    background:linear-gradient(180deg,var(--bg),#f0fff0 60%);
-    color:var(--muted);
-    -webkit-font-smoothing:antialiased;
-    -moz-osx-font-smoothing:grayscale;
-  }
+:root{
+  --green:#32cd32;
+  --green-dark:#28a428;
+  --bg:#ffffff;
+  --panel:#f6fff6;
+  --muted:#2b2b2b;
+  --glass: rgba(255,255,255,0.7);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:linear-gradient(180deg,var(--bg),#f0fff0 60%);
+  color:var(--muted);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
 
-  /* Header */
-  header{
-    position:fixed;left:0;right:0;top:0;height:72px;
-    display:flex;align-items:center;justify-content:space-between;
-    padding:14px 22px;background:linear-gradient(90deg,var(--green),var(--green-dark));
-    color:#fff;z-index:60;box-shadow:0 10px 30px rgba(50,205,50,0.12);
-  }
-  header .brand{display:flex;gap:14px;align-items:center}
-  header .brand .logo{
-    width:46px;height:46px;border-radius:10px;background:rgba(255,255,255,0.15);
-    display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;
-  }
-  header h1{font-size:18px;letter-spacing:0.2px;margin:0}
-  nav.desktop{display:flex;gap:18px;align-items:center}
-  nav.desktop a{color:#fff;text-decoration:none;font-weight:600;padding:8px;border-radius:8px}
-  nav.desktop a:hover{background:rgba(255,255,255,0.08)}
+/* Header */
+header{
+  position:fixed;left:0;right:0;top:0;height:72px;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 22px;background:linear-gradient(90deg,var(--green),var(--green-dark));
+  color:#fff;z-index:60;box-shadow:0 10px 30px rgba(50,205,50,0.12);
+}
+header .brand{display:flex;gap:14px;align-items:center}
+header .brand .logo{
+  width:46px;height:46px;border-radius:10px;background:rgba(255,255,255,0.15);
+  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;
+}
+header h1{font-size:18px;letter-spacing:0.2px;margin:0}
+nav.desktop{display:flex;gap:18px;align-items:center}
+nav.desktop a{color:#fff;text-decoration:none;font-weight:600;padding:8px;border-radius:8px}
+nav.desktop a:hover{background:rgba(255,255,255,0.08)}
 
-  /* Burger */
-  .burger{display:none;width:44px;height:44px;border-radius:9px;align-items:center;justify-content:center;cursor:pointer}
-  .burger div{width:22px;height:2px;background:#fff;margin:3px 0;border-radius:2px}
+/* Burger */
+.burger{display:none;width:44px;height:44px;border-radius:9px;align-items:center;justify-content:center;cursor:pointer}
+.burger div{width:22px;height:2px;background:#fff;margin:3px 0;border-radius:2px}
 
-  /* Main layout */
-  main{padding:96px 28px 48px;display:flex;gap:28px;align-items:flex-start;max-width:1200px;margin:0 auto}
-  .left{
-    flex:0 1 520px; position:relative;
-    background:linear-gradient(180deg,rgba(50,205,50,0.03), rgba(50,205,50,0.01));
-    border-radius:18px;padding:18px;box-shadow:0 10px 30px rgba(50,205,50,0.06);
-  }
-  .right{
-    flex:1; min-width:320px; max-width:540px;
-    background:var(--panel); border-radius:16px;padding:18px;box-shadow:0 10px 30px rgba(50,205,50,0.06);
-    position:sticky; top:96px; height:fit-content;
-  }
+/* Main layout */
+main{padding:96px 28px 48px;display:flex;gap:28px;align-items:flex-start;max-width:1200px;margin:0 auto}
+.left{
+  flex:0 1 520px; position:relative;
+  background:linear-gradient(180deg,rgba(50,205,50,0.03), rgba(50,205,50,0.01));
+  border-radius:18px;padding:18px;box-shadow:0 10px 30px rgba(50,205,50,0.06);
+}
+.right{
+  flex:1; min-width:320px; max-width:540px;
+  background:var(--panel); border-radius:16px;padding:18px;box-shadow:0 10px 30px rgba(50,205,50,0.06);
+  position:sticky; top:96px; height:fit-content;
+}
 
-  /* Image area */
-  .body-wrap{position:relative;width:100%;display:flex;justify-content:center;align-items:center;padding:8px}
-  .body-card{width:100%;max-width:420px;border-radius:14px;overflow:hidden;background:transparent;position:relative}
-  .body-svg{width:100%;height:auto;display:block}
+/* Image area */
+.body-wrap{position:relative;width:100%;display:flex;justify-content:center;align-items:center;padding:8px}
+.body-card{width:100%;max-width:420px;border-radius:14px;overflow:hidden;background:transparent;position:relative}
+.body-svg{width:100%;height:auto;display:block}
 
-  /* hotspot style */
-  .hotspot{position:absolute;transform:translate(-50%,-50%);cursor:pointer;
-    transition:all .18s cubic-bezier(.2,.9,.3,1);border-radius:8px;
-    outline:3px solid rgba(50,205,50,0.12);
-    backdrop-filter: blur(2px);
-  }
-  .hotspot:hover{transform:translate(-50%,-50%) scale(1.08);outline-color:rgba(50,205,50,0.25)}
+/* hotspot style */
+.hotspot{position:absolute;transform:translate(-50%,-50%);cursor:pointer;
+  transition:all .18s cubic-bezier(.2,.9,.3,1);border-radius:8px;
+  outline:3px solid rgba(50,205,50,0.12);
+  backdrop-filter: blur(2px);
+}
+.hotspot:hover{transform:translate(-50%,-50%) scale(1.08);outline-color:rgba(50,205,50,0.25)}
 
-  /* label */
-  .label{
-    position:absolute;padding:6px 10px;border-radius:999px;background:var(--glass);border:1px solid rgba(0,0,0,0.06);
-    font-weight:600;font-size:13px;color:var(--muted);
-    transform:translate(-50%,-140%);white-space:nowrap;
-  }
+/* label */
+.label{
+  position:absolute;padding:6px 10px;border-radius:999px;background:var(--glass);border:1px solid rgba(0,0,0,0.06);
+  font-weight:600;font-size:13px;color:var(--muted);
+  transform:translate(-50%,-140%);white-space:nowrap;
+}
 
-  /* Right info */
-  .info h2{margin:0 0 8px 0;color:var(--green-dark);font-size:20px}
-  .info img{width:160px;height:110px;object-fit:cover;border-radius:10px;display:block;margin-bottom:12px;box-shadow:0 8px 20px rgba(30,30,30,0.06)}
-  .meta{font-size:14px;margin-bottom:8px;color:#444}
-  .section-title{font-weight:700;color:#222;margin-top:12px;margin-bottom:6px}
-  .list{margin:0;padding-left:18px}
-  .list li{margin-bottom:6px;line-height:1.35;color:#333}
+/* Right info */
+.info h2{margin:0 0 8px 0;color:var(--green-dark);font-size:20px}
+.info img{width:160px;height:110px;object-fit:cover;border-radius:10px;display:block;margin-bottom:12px;box-shadow:0 8px 20px rgba(30,30,30,0.06)}
+.meta{font-size:14px;margin-bottom:8px;color:#444}
+.section-title{font-weight:700;color:#222;margin-top:12px;margin-bottom:6px}
+.list{margin:0;padding-left:18px}
+.list li{margin-bottom:6px;line-height:1.35;color:#333}
 
-  /* search box */
-  .search-row{display:flex;gap:10px;margin-bottom:12px}
-  .search-row input{
-    flex:1;padding:10px 14px;border-radius:999px;border:2px solid rgba(50,205,50,0.14);
-    outline:none;font-size:14px;background:transparent;
-  }
-  .search-row button{padding:10px 14px;border-radius:10px;border:none;background:var(--green);color:#fff;font-weight:700;cursor:pointer}
+/* search box */
+.search-row{display:flex;gap:10px;margin-bottom:12px}
+.search-row input{
+  flex:1;padding:10px 14px;border-radius:999px;border:2px solid rgba(50,205,50,0.14);
+  outline:none;font-size:14px;background:transparent;
+}
+.search-row button{padding:10px 14px;border-radius:10px;border:none;background:var(--green);color:#fff;font-weight:700;cursor:pointer}
 
-  /* footer small */
-  footer{margin:24px auto;text-align:center;color:#666;font-size:13px;padding-bottom:30px}
+/* footer small */
+footer{margin:24px auto;text-align:center;color:#666;font-size:13px;padding-bottom:30px}
 
-  /* cards grid (examples) */
-  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
-  .mini{background:#fff;padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.04);font-weight:600}
+/* cards grid (examples) */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+.mini{background:#fff;padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.04);font-weight:600}
 
-  /* responsive */
-  @media(max-width:980px){
-    main{flex-direction:column;align-items:center;padding:96px 18px 48px}
-    .left,.right{max-width:980px;width:100%}
-    nav.desktop{display:none}
-    .burger{display:flex}
-    .right{position:relative;top:unset}
-  }
+/* responsive */
+@media(max-width:980px){
+  main{flex-direction:column;align-items:center;padding:96px 18px 48px}
+  .left,.right{max-width:980px;width:100%}
+  nav.desktop{display:none}
+  .burger{display:flex}
+  .right{position:relative;top:unset}
+}
 </style>
 </head>
 <body>
@@ -117,8 +117,8 @@
   <div class="brand">
     <div class="logo">MMA</div>
     <div>
-      <h1 style="margin:0;font-size:16px">MuscleMasterAcademy — Injury Prevention</h1>
-      <div style="font-size:12px;opacity:0.9">Адаптивті • Ақ-Жасыл • Портфолио үшін</div>
+      <h1 style="margin:0;font-size:16px">Master Muscle Academy</h1>
+      <div style="font-size:12px;opacity:0.9">Адаптивті • Ақ-Жасыл • Портфолио</div>
     </div>
   </div>
 
@@ -148,90 +148,38 @@
 
     <div class="body-wrap">
       <div class="body-card" id="bodyCard">
-        <!-- Simple SVG human silhouette (front) with hotspots placed by coords (percentage positions) -->
         <svg class="body-svg" viewBox="0 0 300 700" xmlns="http://www.w3.org/2000/svg">
-          <!-- background pale card -->
           <defs>
             <linearGradient id="g1" x1="0" x2="0" y1="0" y2="1">
               <stop offset="0" stop-color="#ffffff" stop-opacity="0.2"/>
               <stop offset="1" stop-color="#f0fff0" stop-opacity="1"/>
             </linearGradient>
           </defs>
-
           <rect x="0" y="0" width="300" height="700" rx="18" fill="url(#g1)"/>
-          <!-- minimalistic body front silhouette -->
           <g id="frontBody" transform="translate(60,20)">
-            <!-- head -->
             <ellipse cx="90" cy="50" rx="34" ry="34" fill="#fff" stroke="rgba(0,0,0,0.04)"/>
-            <!-- torso -->
             <path d="M60 90 C45 150, 45 210, 50 260 C60 320,120 320,130 260 C135 210,135 150,120 90 Z"
                   fill="#fff" stroke="rgba(0,0,0,0.04)"/>
-            <!-- arms (simplified) -->
             <path d="M20 120 C10 140,10 200,20 240" stroke="#fff" stroke-width="18" stroke-linecap="round" fill="none"/>
             <path d="M200 120 C210 140,210 200,200 240" stroke="#fff" stroke-width="18" stroke-linecap="round" fill="none"/>
-            <!-- legs -->
             <path d="M80 260 C72 340,72 420,78 520" stroke="#fff" stroke-width="22" stroke-linecap="round" fill="none"/>
             <path d="M110 260 C118 340,118 420,112 520" stroke="#fff" stroke-width="22" stroke-linecap="round" fill="none"/>
           </g>
         </svg>
 
-        <!-- HOTSPOTS (absolute over svg card) -->
-        <!-- Format: data-key matches dataset in JS -->
-        <!-- positions are % relative to body-card element, adjust if you replace image -->
-        <div class="hotspot" data-key="neck_back" title="Жот (арқа) — Жот/шия"
-             style="left:50%; top:9%; width:46px; height:46px;">
-          <div class="label">Жот</div>
-        </div>
+        <!-- HOTSPOTS -->
+        <div class="hotspot" data-key="neck_back" title="Жот (Арқа / Шия)" style="left:50%; top:9%; width:46px; height:46px;"><div class="label">Жот</div></div>
+        <div class="hotspot" data-key="shoulders" title="Плечи" style="left:50%; top:20%; width:56px; height:56px;"><div class="label">Плечи</div></div>
+        <div class="hotspot" data-key="upper_chest" title="Грудь — Верхняя" style="left:50%; top:30%; width:88px; height:56px;"><div class="label">Грудь (верх)</div></div>
+        <div class="hotspot" data-key="middle_chest" title="Грудь — Средняя" style="left:50%; top:38%; width:92px; height:56px;"><div class="label">Грудь (средняя)</div></div>
+        <div class="hotspot" data-key="lower_chest" title="Грудь — Нижняя" style="left:50%; top:46%; width:92px; height:56px;"><div class="label">Грудь (нижн)</div></div>
+        <div class="hotspot" data-key="biceps" title="Бицепс" style="left:23%; top:32%; width:48px; height:48px;"><div class="label">Бицепс</div></div>
+        <div class="hotspot" data-key="triceps" title="Трицепс" style="left:76%; top:32%; width:48px; height:48px;"><div class="label">Трицепс</div></div>
+        <div class="hotspot" data-key="lats" title="Широчайшая" style="left:15%; top:40%; width:72px; height:72px;"><div class="label">Широчайшая</div></div>
+        <div class="hotspot" data-key="rhomboids" title="Ромбовидные" style="left:45%; top:28%; width:44px; height:44px;"><div class="label">Ромбовидные</div></div>
+        <div class="hotspot" data-key="legs" title="Аяқ" style="left:50%; top:74%; width:120px; height:120px;"><div class="label">Аяқ</div></div>
 
-        <div class="hotspot" data-key="shoulders" title="Плечи"
-             style="left:50%; top:20%; width:56px; height:56px;">
-          <div class="label">Плечи</div>
-        </div>
-
-        <div class="hotspot" data-key="upper_chest" title="Грудь — Верхняя"
-             style="left:50%; top:30%; width:88px; height:56px;">
-          <div class="label">Грудь (верх)</div>
-        </div>
-
-        <div class="hotspot" data-key="middle_chest" title="Грудь — Средняя"
-             style="left:50%; top:38%; width:92px; height:56px;">
-          <div class="label">Грудь (средняя)</div>
-        </div>
-
-        <div class="hotspot" data-key="lower_chest" title="Грудь — Нижняя"
-             style="left:50%; top:46%; width:92px; height:56px;">
-          <div class="label">Грудь (нижн)</div>
-        </div>
-
-        <div class="hotspot" data-key="biceps" title="Бицепс"
-             style="left:23%; top:32%; width:48px; height:48px;">
-          <div class="label">Бицепс</div>
-        </div>
-
-        <div class="hotspot" data-key="triceps" title="Трицепс"
-             style="left:76%; top:32%; width:48px; height:48px;">
-          <div class="label">Трицепс</div>
-        </div>
-
-        <div class="hotspot" data-key="lats" title="Широчайшая"
-             style="left:15%; top:40%; width:72px; height:72px;">
-          <div class="label">Широчайшая</div>
-        </div>
-
-        <div class="hotspot" data-key="rhomboids" title="Ромбовидные"
-             style="left:45%; top:28%; width:44px; height:44px;">
-          <div class="label">Ромбовидные</div>
-        </div>
-
-        <div class="hotspot" data-key="legs" title="Аяқ (ноги)"
-             style="left:50%; top:74%; width:120px; height:120px;">
-          <div class="label">Аяқ</div>
-        </div>
-
-        <!-- back toggle button -->
-        <button id="toggleView" style="position:absolute;right:12px;bottom:12px;background:var(--green);color:#fff;border:none;padding:8px 12px;border-radius:10px;cursor:pointer;box-shadow:0 8px 20px rgba(50,205,50,0.18)">
-          Front / Back
-        </button>
+        <button id="toggleView" style="position:absolute;right:12px;bottom:12px;background:var(--green);color:#fff;border:none;padding:8px 12px;border-radius:10px;cursor:pointer;box-shadow:0 8px 20px rgba(50,205,50,0.18)">Front / Back</button>
       </div>
     </div>
 
@@ -252,16 +200,12 @@
 
       <div class="section">
         <div class="section-title">Жаттығулар</div>
-        <ul class="list" id="exerciseList">
-          <li>Мысал жаттығу 1</li>
-        </ul>
+        <ul class="list" id="exerciseList"><li>Мысал жаттығу 1</li></ul>
       </div>
 
       <div class="section">
         <div class="section-title">Травмадан сақтау кеңестері</div>
-        <ul class="list" id="injuryList">
-          <li>Жылыту міндетті: 8-12 мин</li>
-        </ul>
+        <ul class="list" id="injuryList"><li>Жылыту міндетті: 8-12 мин</li></ul>
       </div>
 
       <div style="margin-top:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
@@ -272,161 +216,22 @@
   </aside>
 </main>
 
-<footer id="contact">
-  Веб-сайт дайын — суреттеріңізді / контентті ауыстырыңыз. © MuscleCare
-</footer>
+<footer id="contact">Веб-сайт дайын — суреттеріңізді / контентті ауыстырыңыз. © Master Muscle Academy</footer>
 
 <script>
-/* ---------- Dataset: muscle info (Kazakh/Russian mix) ---------- */
-/* Each key must match data-key in hotspot elements. Edit texts as you wish. */
 const MUSCLES = {
-  neck_back: {
-    title: "Жот (Арқа / Шия)",
-    img: "", // path e.g. "assets/neck.jpg"
-    desc: "Арқа/шия — постуральді маңызды аймақ. Тұрақты қуатты ұстамай жаттығу жарақатқа әкелуі мүмкін.",
-    exercises: [
-      "Күнделікті жылыту: жеңіл айналдырулар, жеңіл қол айналдырулар 2–3 мин",
-      "Isometric holds (қысқа тұрақтылық жаттығулары)",
-      "Тартылулар/rows жеңіл қимылмен (формаға назар)"
-    ],
-    injury: [
-      "Жылыту — міндетті (10 минут).",
-      "Жүк біртіндеп өсіріңіз, қатты импульсті емес.",
-      "Шыңжандылық қалыпқа келмесе жаттығуды доғыңызды."
-    ]
-  },
-  shoulders: {
-    title: "Плечи (Иық)",
-    img: "",
-    desc: "Иық — өте сезімтал буын. Артық амплитуда мен нашар форма — травма негізгі себебі.",
-    exercises: [
-      "Shoulder press (дұрыс техникамен)",
-      "Lateral raises 3×12 (жеңіл салмақ)",
-      "Face pulls — задняя дельта және тұрақтылық"
-    ],
-    injury: [
-      "Жылыту + ротатор манжетаға арналған тізбек жаттығулары.",
-      "Амплитуданы бақылау: толық шпилькаға дейін емес, тек қауіпсіз диапазон.",
-      "Ауыр салмақты біртіндеп қосыңыз."
-    ]
-  },
-  upper_chest: {
-    title: "Грудь — Верхняя (Жоғарғы кеуде)",
-    img: "",
-    desc: "Бұрыштылығы жоғары жаттығулар кеуденің жоғарғы бөлігін дамытады.",
-    exercises: [
-      "Incline bench press 4×8-12",
-      "Incline dumbbell flyes 3×12",
-      "Incline push-ups"
-    ],
-    injury: [
-      "Кеудені қыздыру: жеңіл жымдасу және scapular retraction.",
-      "Штанганы төмен түсіргенде локтіні бақылаңыз.",
-      "Кеудені ауыр салмақпен «жұлып» алмаңыз."
-    ]
-  },
-  middle_chest: {
-    title: "Грудь — Средняя (Орта)",
-    img: "",
-    desc: "Классикалық ескі кеуде аймағы. Қолдау мен тепе-теңдік маңызды.",
-    exercises: [
-      "Bench press 4×6-10",
-      "Dumbbell flyes 3×12",
-      "Push-ups 4×15"
-    ],
-    injury: [
-      "Локтіні тым сыртқа шығармаңыз — бұл плечоға жүкті арттырады.",
-      "Тұрақты scapular position сақтаңыз.",
-      "Ауыр жүктемелерде әріптес/spotter болсын."
-    ]
-  },
-  lower_chest: {
-    title: "Грудь — Нижняя (Төменгі)",
-    img: "",
-    desc: "Төменгі кеуде үшін бейімді тренинг — decline press немесе dips.",
-    exercises: [
-      "Decline bench press 3×8-12",
-      "Dips 3×8-15 (контролденген)",
-      "Cable downward flyes"
-    ],
-    injury: [
-      "Dip жасағанда иықты алшақтатпаңыз — жайлы диапазонда жұмыс істеңіз.",
-      "Тіземді және кеудені бір уақытта тартпау."
-    ]
-  },
-  biceps: {
-    title: "Бицепс",
-    img: "",
-    desc: "Бицепс — визуалды бұлшықет, қолдың иілуі және күшін дамытады.",
-    exercises: [
-      "Barbell curls 4×8-12",
-      "Hammer curls 3×10-12",
-      "Concentration curls 3×10"
-    ],
-    injury: [
-      "Қолды толығымен серпіп алмаңыз (cheat-позалар жарақатқа апарады).",
-      "Тізе/арқа арқылы жүктемені алмаңыз — локте мен иықты бақылаңыз."
-    ]
-  },
-  triceps: {
-    title: "Трицепс",
-    img: "",
-    desc: "Трицепс — қолдың сығылуын қамтамасыз етеді.",
-    exercises: [
-      "Skull crushers 3×8-12",
-      "Tricep dips 3×10-15",
-      "Rope pushdowns 4×12"
-    ],
-    injury: [
-      "Жақсы жылыту, локтідегі ауыртпалықты біртіндеп өсіру.",
-      "Техниканы бұзуға жол бермеңіз."
-    ]
-  },
-  lats: {
-    title: "Широчайшая (Lats)",
-    img: "",
-    desc: "Артқы бүйіріндегі үлкен бұлшықет, тарту және төмендету қозғалыстары үшін.",
-    exercises: [
-      "Pull-ups 4×Max",
-      "Lat pulldown 4×8-12",
-      "Bent-over rows 4×8-12"
-    ],
-    injury: [
-      "Арқа түзулігін сақтаңыз, белге түсірмеу.",
-      "Тартуларда кенеттен толтырудан сақ болыңыз."
-    ]
-  },
-  rhomboids: {
-    title: "Ромбовидные",
-    img: "",
-    desc: "Шықшыттарды тартып, жаққа әкелетін терең арқа бұлшықеті.",
-    exercises: [
-      "Seated rows 4×10",
-      "Reverse flyes 3×12",
-      "Scapular retractions"
-    ],
-    injury: [
-      "Арқаның тік екеніне көз жеткізіңіз.",
-      "Артық спазмнан қорғау үшін серпімді ұзарулар."
-    ]
-  },
-  legs: {
-    title: "Аяқ (Ноги)",
-    img: "",
-    desc: "Қуат пен тұрақтылықтың негізі — аяқ бұлшықеттері.",
-    exercises: [
-      "Squats 4×6-12",
-      "Lunges 3×12 (әр аяқ)",
-      "Romanian deadlift 4×8-10"
-    ],
-    injury: [
-      "Техника — ең бастысы: тізені шетке шығармаңыз.",
-      "Жылыту: төменгі аяққа және жамбасты ұсыну 10 мин."
-    ]
-  }
+  neck_back: {title:"Жот (Арқа / Шия)", img:"", desc:"Арқа/шия — постуральді маңызды аймақ.", exercises:["Күнделікті жылыту","Isometric holds","Тартылулар/rows жеңіл қимылмен"], injury:["Жылыту — міндетті","Жүк біртіндеп өсіріңіз","Шыңжандылық қалыпқа келмесе тоқтаңыз"]},
+  shoulders: {title:"Плечи (Иық)", img:"", desc:"Иық — сезімтал буын.", exercises:["Shoulder press","Lateral raises 3×12","Face pulls"], injury:["Жылыту + ротатор манжета","Амплитуданы бақылау","Ауыр салмақты біртіндеп қосыңыз"]},
+  upper_chest: {title:"Грудь — Верхняя", img:"", desc:"Бұрыштылығы жоғары жаттығулар.", exercises:["Incline bench press","Incline dumbbell flyes","Incline push-ups"], injury:["Жылыту","Штанганы төмен түсіргенде локтіні бақылаңыз","Ауыр салмақпен «жұлып» алмаңыз"]},
+  middle_chest: {title:"Грудь — Средняя", img:"", desc:"Классикалық ескі кеуде аймағы.", exercises:["Bench press","Dumbbell flyes","Push-ups"], injury:["Локтіні тым сыртқа шығармаңыз","Тұрақты scapular position сақтаңыз","Ауыр жүктемелерде spotter болсын"]},
+  lower_chest: {title:"Грудь — Нижняя", img:"", desc:"Төменгі кеуде бейімді тренинг.", exercises:["Decline bench press","Dips","Cable downward flyes"], injury:["Dip жасағанда иықты алшақтатпаңыз","Тіземді және кеудені бір уақытта тартпау"]},
+  biceps: {title:"Бицепс", img:"", desc:"Бицепс — визуалды бұлшықет.", exercises:["Barbell curls","Hammer curls","Concentration curls"], injury:["Қолды серпіп алмаңыз","Тізе/арқа арқылы жүктемені алмаңыз"]},
+  triceps: {title:"Трицепс", img:"", desc:"Трицепс — қолдың сығылуын қамтамасыз етеді.", exercises:["Skull crushers","Tricep dips","Rope pushdowns"], injury:["Жақсы жылыту","Техниканы бұзуға жол бермеңіз"]},
+  lats: {title:"Широчайшая (Lats)", img:"", desc:"Артқы бүйіріндегі үлкен бұлшықет.", exercises:["Pull-ups","Lat pulldown","Bent-over rows"], injury:["Арқа түзулігін сақтаңыз","Тартуларда кенеттен толтырудан сақ болыңыз"]},
+  rhomboids: {title:"Ромбовидные", img:"", desc:"Шықшыттарды тартып, жаққа әкелетін бұлшықет.", exercises:["Seated rows","Reverse flyes","Scapular retractions"], injury:["Арқаның тік екеніне көз жеткізіңіз","Артық спазмнан қорғау үшін серпімді ұзарулар"]},
+  legs: {title:"Аяқ (Ноги)", img:"", desc:"Қуат пен тұрақтылықтың негізі — аяқ бұлшықеттері.", exercises:["Squats","Lunges","Romanian deadlift"], injury:["Техника — ең бастысы","Жылыту: төменгі аяққа және жамбасты ұсыну"]}
 };
 
-/* ---------- UI logic ---------- */
 const hotspots = document.querySelectorAll('.hotspot');
 const titleEl = document.getElementById('muscleTitle');
 const photoEl = document.getElementById('musclePhoto');
@@ -439,111 +244,59 @@ const toggleView = document.getElementById('toggleView');
 
 function showMuscle(key){
   const data = MUSCLES[key];
-  if(!data){
-    titleEl.textContent = "Ақпарат табылмады";
-    photoEl.style.display='none';
-    descEl.textContent = "Бұл бұлшықет үшін контент әлі толтырылмаған.";
-    exerciseList.innerHTML = "<li>--</li>";
-    injuryList.innerHTML = "<li>--</li>";
-    return;
-  }
-  titleEl.textContent = data.title;
-  if(data.img){
-    photoEl.src = data.img; photoEl.style.display='block';
-  } else {
-    photoEl.style.display='none';
-  }
-  descEl.textContent = data.desc;
-  exerciseList.innerHTML = data.exercises.map(it=>`<li>${it}</li>`).join('');
-  injuryList.innerHTML = data.injury.map(it=>`<li>${it}</li>`).join('');
-  // focus visual: animate hotspot
+  if(!data){ titleEl.textContent="Ақпарат жоқ"; photoEl.style.display='none'; descEl.textContent="Контент жоқ"; exerciseList.innerHTML="<li>--</li>"; injuryList.innerHTML="<li>--</li>"; return; }
+  titleEl.textContent=data.title;
+  if(data.img){ photoEl.src=data.img; photoEl.style.display='block'; } else photoEl.style.display='none';
+  descEl.textContent=data.desc;
+  exerciseList.innerHTML=data.exercises.map(it=>`<li>${it}</li>`).join('');
+  injuryList.innerHTML=data.injury.map(it=>`<li>${it}</li>`).join('');
   document.querySelectorAll('.hotspot').forEach(h=>h.style.boxShadow='none');
-  const el = document.querySelector(`.hotspot[data-key="${key}"]`);
+  const el=document.querySelector(`.hotspot[data-key="${key}"]`);
   if(el) el.style.boxShadow='0 8px 30px rgba(50,205,50,0.18)';
 }
+hotspots.forEach(h=>{h.addEventListener('click',()=>showMuscle(h.dataset.key)); h.tabIndex=0; h.addEventListener('keypress', e=>{if(e.key==='Enter') h.click();});});
 
-/* Attach events to hotspots */
-hotspots.forEach(h=>{
-  h.addEventListener('click', () => {
-    const key = h.dataset.key;
-    showMuscle(key);
-  });
-  // keyboard accessibility
-  h.tabIndex = 0;
-  h.addEventListener('keypress', e=>{ if(e.key==='Enter') h.click(); });
-});
-
-/* search */
 searchInput.addEventListener('input', ()=>{
-  const q = searchInput.value.trim().toLowerCase();
-  // show only hotspots matching q OR highlight
+  const q=searchInput.value.trim().toLowerCase();
   hotspots.forEach(h=>{
-    const key = h.dataset.key;
-    const d = MUSCLES[key];
+    const d=MUSCLES[h.dataset.key];
     if(!q){ h.style.opacity=1; h.style.pointerEvents='auto'; return; }
-    if(d && (d.title.toLowerCase().includes(q) || d.desc.toLowerCase().includes(q))){
-      h.style.opacity=1; h.style.pointerEvents='auto';
-    } else {
-      h.style.opacity=0.18; h.style.pointerEvents='none';
-    }
+    if(d && (d.title.toLowerCase().includes(q) || d.desc.toLowerCase().includes(q))){ h.style.opacity=1; h.style.pointerEvents='auto'; }
+    else { h.style.opacity=0.18; h.style.pointerEvents='none'; }
   });
 });
-clearSearch.addEventListener('click', ()=>{
-  searchInput.value=''; searchInput.dispatchEvent(new Event('input'));
-});
+clearSearch.addEventListener('click', ()=>{searchInput.value=''; searchInput.dispatchEvent(new Event('input'));});
 
-/* toggle front/back - simple visual swap: we flip labels and update data keys for back view */
-let backView = false;
+let backView=false;
 toggleView.addEventListener('click', ()=>{
-  backView = !backView;
-  // sample behavior: rename some labels to indicate back view
-  if(backView){
-    document.querySelectorAll('.label').forEach(l=>{
-      l.style.background='rgba(240,255,240,0.9)';
-    });
-    // update hotspot keys for back (optional sophisticated mapping can be added)
-    // for now we keep same keys but change header text
-    document.querySelector('.brand h1').textContent = 'MuscleCare — Back / Front';
-  } else {
-    document.querySelectorAll('.label').forEach(l=>{
-      l.style.background='var(--glass)';
-    });
-    document.querySelector('.brand h1').textContent = 'MuscleCare — Injury Prevention';
-  }
+  backView=!backView;
+  document.querySelectorAll('.label').forEach(l=>l.style.background=backView?'rgba(240,255,240,0.9)':'var(--glass)');
+  document.querySelector('.brand h1').textContent=backView?'Master Muscle Academy — Back':'Master Muscle Academy';
 });
 
-/* Reset */
 document.getElementById('resetBtn').addEventListener('click', ()=>{
-  titleEl.textContent = "Таңдаңыз — мысалы: Бицепс";
+  titleEl.textContent="Таңдаңыз — мысалы: Бицепс";
   photoEl.style.display='none';
-  descEl.textContent = "Мұнда әр бұлшықет туралы қысқаша ақпарат, жаттығулар және жарақат алдын алу кеңестері көрсетіледі.";
-  exerciseList.innerHTML = "<li>Мысал жаттығу 1</li>";
-  injuryList.innerHTML = "<li>Жылыту міндетті: 8-12 мин</li>";
-  document.querySelectorAll('.hotspot').forEach(h=>{ h.style.boxShadow='none'; h.style.opacity=1; h.style.pointerEvents='auto' });
+  descEl.textContent="Мұнда әр бұлшықет туралы қысқаша ақпарат көрсетіледі.";
+  exerciseList.innerHTML="<li>Мысал жаттығу 1</li>";
+  injuryList.innerHTML="<li>Жылыту міндетті: 8-12 мин</li>";
+  document.querySelectorAll('.hotspot').forEach(h=>{h.style.boxShadow='none'; h.style.opacity=1; h.style.pointerEvents='auto';});
   searchInput.value='';
 });
 
-/* PDF download stub (client-only) */
-document.getElementById('downloadPDF').addEventListener('click', ()=>{
-  // Simple print to PDF (user can save as PDF from print dialog)
-  window.print();
-});
+document.getElementById('downloadPDF').addEventListener('click', ()=>window.print());
 
-/* Burger menu (mobile) */
-const burger = document.getElementById('burger');
+const burger=document.getElementById('burger');
 burger.addEventListener('click', ()=>{
-  const nav = document.querySelector('nav.desktop');
-  if(nav.style.display === 'flex'){ nav.style.display='none'; }
-  else { nav.style.display='flex'; nav.style.flexDirection='column'; nav.style.position='fixed'; nav.style.top='72px'; nav.style.right='12px'; nav.style.background='linear-gradient(180deg,var(--green),var(--green-dark))'; nav.style.padding='12px'; nav.style.borderRadius='10px'; nav.style.zIndex=200; }
+  const nav=document.querySelector('nav.desktop');
+  if(nav.style.display==='flex'){nav.style.display='none';}
+  else{nav.style.display='flex'; nav.style.flexDirection='column'; nav.style.position='fixed'; nav.style.top='72px'; nav.style.right='12px'; nav.style.background='linear-gradient(180deg,var(--green),var(--green-dark))'; nav.style.padding='12px'; nav.style.borderRadius='10px'; nav.style.zIndex=200;}
 });
 
-/* Accessibility: keyboard focus visible for hotspots */
-document.addEventListener('keydown', (e)=>{
-  if(e.key==='/' && document.activeElement.tagName !== 'INPUT'){ e.preventDefault(); searchInput.focus(); }
-});
-
-/* Initialize sample: show biceps by default */
+document.addEventListener('keydown',(e)=>{if(e.key==='/' && document.activeElement.tagName!=='INPUT'){e.preventDefault(); searchInput.focus();}});
 showMuscle('biceps');
 </script>
 </body>
 </html>
+
+
